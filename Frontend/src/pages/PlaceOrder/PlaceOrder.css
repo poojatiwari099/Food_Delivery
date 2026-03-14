@@ -1,0 +1,81 @@
+.place-order {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 50px;
+    /* margin-top: 10px; */
+    padding: 40px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+/* LEFT SIDE */
+.place-order-left {
+    width: 100%;
+    max-width: 500px;
+}
+
+.place-order-left .title {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 40px;
+}
+
+.place-order-left input {
+    margin-bottom: 15px;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #c5c5c5;
+    border-radius: 6px;
+    outline-color: tomato;
+}
+
+.multi-fields {
+    display: flex;
+    gap: 10px;
+}
+
+/* RIGHT SIDE */
+.place-order-right {
+    width: 100%;
+    max-width: 550px;   /* thoda compact */
+}
+
+
+
+
+/* Remove hr line completely */
+.cart-total hr {
+    display: none;
+}
+
+/* Cart details spacing compact */
+.cart-total-details {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 2px solid #c5c5c5;   /* hr ki jagah bottom line */
+}
+
+/* Last row me border hata do */
+.cart-total-details:last-of-type {
+    border-bottom: none;
+}
+
+/* Button chota + centered */
+.cart-total button {
+    width: 40%;              /* full width nahi */
+    padding: 10px;
+    background: tomato;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    margin: 20px auto 0 auto;   /* center */
+    display: block;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.cart-total button:hover {
+    background: #e5533d;
+}
