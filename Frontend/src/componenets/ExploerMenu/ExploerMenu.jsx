@@ -1,6 +1,6 @@
 import React from "react";
 import "./ExploerMenu.css";
-import { menu_list } from "../../assets/assets";
+import { menu_list } from "../../assets/assets"
 
 // const ExploerMenu = ({ category, setCategory }) => {
 //   return (

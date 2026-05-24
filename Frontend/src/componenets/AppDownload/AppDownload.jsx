@@ -1,7 +1,6 @@
 import React from 'react'
 import "./AppDownload.css"
-import { assests } from '../../assets/assets'
-
+import assets from "../../assets/assets"
 
 const AppDownload = () => {
   return (
@@ -13,11 +12,11 @@ const AppDownload = () => {
 
       <div className='app-download-platforms'>
          <img 
-    src={assests.play_store} 
+    src={assets.play_store} 
     alt='Play Store'
     className='play-store'
   />
-        <img src={assests.app_store} alt='App Store' />
+        <img src={assets.app_store} alt='App Store' />
       </div>
     </div>
   )

@@ -1,6 +1,8 @@
 import React from 'react'
 import "./Footer.css"
-import { assests } from '../assets/assets'
+import assets from "../assets/assets"
+
+
 const Footer = () => {
   return (
     <>
@@ -8,7 +10,7 @@ const Footer = () => {
   <div className="footer-content">
 
     <div className="footer-content-left">
-      <img src={assests.logo} alt=''/>
+      <img src={assets.logo} alt=''/>
       <p>
         Lorem ipsum dolor sit amet consectetur adipisicing elit. Error fugit porro omnis dicta! Tempore
          temporibus facilis debitis voluptatibus ullam recusandae accusamus, impedit facere vel veritatiseveniet sit necessitatibus explicabo iure?
@@ -18,9 +20,9 @@ const Footer = () => {
       </p>
 
       <div className="footer-social-icons">
-        <img src={assests.twitter} alt="" />
-        <img src={assests.facebook} alt="" />
-        <img src={assests.linkedin} alt="" />
+        <img src={assets.twitter} alt="" />
+        <img src={assets.facebook} alt="" />
+        <img src={assets.linkedin} alt="" />
       </div>
     </div>
 

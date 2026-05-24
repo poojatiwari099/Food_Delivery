@@ -1,18 +1,17 @@
 import mongoose from "mongoose";
 
-const dbcannection = async () => {
-  const dbUrl = process.env.DB_URL;
- 
+const dbConnection = async () => {
   try {
-    await mongoose.connect(dbUrl,{
-      family:4,authSource:'admin'
+    const db = await mongoose.connect(process.env.MONGO_URI);
 
-    });
+    console.log("✅ Database connected successfully");
 
-    console.log("database connection");
   } catch (error) {
-    console.log(error);
+
+    console.log("❌ Database connection error:", error.message);
+    
     process.exit(1);
   }
 };
-export default dbcannection;
+
+export default dbConnection;

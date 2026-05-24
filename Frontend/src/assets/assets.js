@@ -2,11 +2,13 @@
 import logo from "./logo.png";
 import app_store from "./app_store.png"
 import play_store from "./play_store.png"
+import profile_image from "./profile_image.jpeg"
+import shopping_bag from "./shopping_bag.png"
 
 // ===== STORE BUTTONS =====
 import android from "./android.png";
 
-// ===== ICONS =====
+// ==== ICONS =====
 import search from "./search.png";
 import shopping_cart from "./shopping_cart.png";
 import user_pen from "./user_pen.png";
@@ -24,8 +26,10 @@ import badge_minus from "./badge_minus.png";
 import facebook from "./facebook.png";
 import twitter from "./twitter.png";
 import linkedin from "./linkedin.png";
+import parcel_image from "./parcel_image.jpeg";
 
-// ===== FOOD / BANNER IMAGES (examples) =====
+
+// ===== FOOD / BANNER IMAGES (examples) ====
 import food_1 from "./food_1.jpg";
 import food_2 from "./food_2.jpg";
 import food_3 from "./food_3.jpg"
@@ -109,9 +113,11 @@ import food_77 from "./food_77.jpg";
 
 
 
-export const assests = {
+const assets= {
     logo,
-   
+    parcel_image,
+    shopping_bag,
+   profile_image,
     android,
     search,
     shopping_cart,
@@ -209,60 +215,62 @@ export const assests = {
 
 };
 
+export default assets;
+
 
 export const menu_list = [
   {
     id: 1,
     name: "Burger",
-    image: assests.food_28,
+    image: assets.food_28,
   
   },
   {
     id: 2,
     name: "Pizza",
-    image:assests.food_9,
+    image:assets.food_9,
   
   },
   {
     id: 3,
     name: "Pasta",
-    image: assests.food_47,
+    image: assets.food_47,
    
   },
   {
     id: 4,
     name: "Momos",
-    image: assests.food_20,
+    image: assets.food_20,
   
   },
   {
     id: 5,
     name: "Noodles",
-    image:assests.food_2,
+    image:assets.food_2,
    
   },
   {
     id: 6,
     name: "Sandwich",
-    image: assests.food_61,
+    image: assets.food_61,
     
   },
   {
     id: 7,
     name: "Biryani",
-    image: assests.food_15,
+    image: assets.food_15,
    
   },
   {
     id: 8,
     name: "Salads",
-    image: assests.food_51,
+    image: assets.food_51,
   
   },
   {
     id: 9,
     name: "Fresh Juice",
-    image: assests.food_3,
+    image: assets.food_3,
   }
 ];
 
@@ -273,7 +281,7 @@ export const menu_list = [
   {
     _id: 1,
     name: "Food Thali",
-    image: assests.food_1,
+    image: assets.food_1,
     price: 5,
     description: "Traditional Indian food thali served with multiple delicious dishes.",
     category: "Biryani",
@@ -281,7 +289,7 @@ export const menu_list = [
   {
     _id: 2,
     name: "Noodles",
-    image: assests.food_2,
+    image: assets.food_2,
     price: 6,
  description: "Hot and tasty noodles cooked with vegetables and flavorful spices.",
      category: "Noodles",
@@ -289,7 +297,7 @@ export const menu_list = [
   {
     _id: 3,
     name: "Orange jusice",
-    image: assests.food_3,
+    image: assets.food_3,
     price: 7,
   description: "Freshly prepared orange juice full of natural sweetness and vitamin C.",
       category: "Fresh Juice",
@@ -298,7 +306,7 @@ export const menu_list = [
   {
     _id: 4,
     name: "Paneer Rool",
-    image: assests.food_4,
+    image: assets.food_4,
     price: 8,
  description: "Soft paneer roll filled with spicy stuffing and fresh vegetables.",
      category: "Dosa",
@@ -306,7 +314,7 @@ export const menu_list = [
   {
     _id: 5,
     name: "Ice-Cream Sake",
-    image: assests.food_5,
+    image: assets.food_5,
     price: 9,
 description: "Refreshing ice-cream shake blended with creamy milk and sweetness.",
     category: "Fresh Juice",
@@ -314,7 +322,7 @@ description: "Refreshing ice-cream shake blended with creamy milk and sweetness.
   {
     _id: 6,
     name: "Ice-cream cone",
-    image: assests.food_6,
+    image: assets.food_6,
     price: 10,
   description: "Crispy ice-cream cone filled with rich and creamy flavored ice-cream.",
       category: "Ice-cream",
@@ -323,7 +331,7 @@ description: "Refreshing ice-cream shake blended with creamy milk and sweetness.
   {
     _id: 7,
     name: "Veg Momos",
-    image: assests.food_7,
+    image: assets.food_7,
     price: 7,
   description: "Steamed veg momos stuffed with fresh vegetables and served hot.",
       category: "Momos",
@@ -331,7 +339,7 @@ description: "Refreshing ice-cream shake blended with creamy milk and sweetness.
   {
     _id: 8,
     name: "Ice-cream cup",
-    image: assests.food_8,
+    image: assets.food_8,
     price: 7,
   description: "Delicious ice-cream served in a cup with smooth creamy texture.",
       category: "Ice-cream",
@@ -339,7 +347,7 @@ description: "Refreshing ice-cream shake blended with creamy milk and sweetness.
   {
     _id: 9,
     name: "Paneer pizza",
-    image: assests.food_9,
+    image: assets.food_9,
     price: 8,
   description: "Paneer pizza topped with cheese and flavorful paneer chunks.",
       category: "Pizza",
@@ -348,7 +356,7 @@ description: "Refreshing ice-cream shake blended with creamy milk and sweetness.
   {
     _id: 10,
     name: "Tomato Pizza",
-    image: assests.food_10,
+    image: assets.food_10,
     price: 5,
  description: "Classic tomato pizza with melted cheese and tangy tomato topping.",
      category: "Pizza",
@@ -356,7 +364,7 @@ description: "Refreshing ice-cream shake blended with creamy milk and sweetness.
   {
     _id: 11,
     name: "Biryani",
-    image: assests.food_11,
+    image: assets.food_11,
     price: 6,
  description: "Aromatic biryani cooked with spices and rich flavors.",
      category: "Biryani",
@@ -364,7 +372,7 @@ description: "Refreshing ice-cream shake blended with creamy milk and sweetness.
   {
     _id: 12,
     name: "Paneer Momos",
-    image: assests.food_12,
+    image: assets.food_12,
     price: 7,
   description: "Soft momos filled with spicy paneer stuffing.",
       category: "Momos",
@@ -373,7 +381,7 @@ description: "Refreshing ice-cream shake blended with creamy milk and sweetness.
   {
     _id: 13,
     name: "Chocolate cake",
-    image: assests.food_13,
+    image: assets.food_13,
     price: 6,
   description: "Rich and moist chocolate cake with a smooth chocolate flavor.",
       category: "Cakes",
@@ -381,7 +389,7 @@ description: "Refreshing ice-cream shake blended with creamy milk and sweetness.
   {
     _id: 14,
     name: "Pasta",
-    image: assests.food_14,
+    image: assets.food_14,
     price: 7,
   description: "Creamy pasta cooked with sauce and perfectly seasoned spices.",
       category: "Pasta",
@@ -389,7 +397,7 @@ description: "Refreshing ice-cream shake blended with creamy milk and sweetness.
   {
     _id: 15,
     name: " Veg Biryani",
-    image: assests.food_15,
+    image: assets.food_15,
     price: 8,
    description: "Flavorful biryani made with aromatic rice and spices.",
     category: "Biryani",
@@ -398,7 +406,7 @@ description: "Refreshing ice-cream shake blended with creamy milk and sweetness.
   {
     _id: 16,
     name: "Hot coffee",
-    image: assests.food_16,
+    image: assets.food_16,
     price: 7,
   description: "Hot brewed coffee with strong aroma and rich taste.",
       category: "Fresh Juice",
@@ -407,7 +415,7 @@ description: "Refreshing ice-cream shake blended with creamy milk and sweetness.
   {
     _id: 17,
     name: "Chenken Biryani",
-    image: assests.food_17,
+    image: assets.food_17,
     price: 8,
    description: "Spicy chicken biryani cooked with tender chicken and fragrant rice.",
     category: "Biryani",
@@ -415,7 +423,7 @@ description: "Refreshing ice-cream shake blended with creamy milk and sweetness.
   {
     _id: 18,
     name: "Cocacola",
-    image: assests.food_18,
+    image: assets.food_18,
     price: 9,
   description: "Chilled Coca-Cola served fresh to refresh your mood.",
     category: "Fresh Juice",
@@ -424,7 +432,7 @@ description: "Refreshing ice-cream shake blended with creamy milk and sweetness.
   {
     _id: 19,
     name: "Red juice",
-    image: assests.food_19,
+    image: assets.food_19,
     price: 9,
 description: "Refreshing red juice made from fresh fruits.",
     category: "Fresh Juice",
@@ -432,7 +440,7 @@ description: "Refreshing red juice made from fresh fruits.",
   {
     _id: 20,
     name: "Chicken momos",
-    image: assests.food_20,
+    image: assets.food_20,
     price: 11,
  description: "Juicy chicken momos stuffed with flavorful minced chicken.",
      category: "Momos",
@@ -441,7 +449,7 @@ description: "Refreshing red juice made from fresh fruits.",
   {
     _id: 21,
     name: "Salade",
-    image: assests.food_21,
+    image: assets.food_21,
     price: 10,
 description: "Fresh healthy salad prepared with seasonal vegetables.",
     category: "Salads",
@@ -449,7 +457,7 @@ description: "Fresh healthy salad prepared with seasonal vegetables.",
   {
     _id: 22,
     name: "Cream Rool",
-    image: assests.food_22,
+    image: assets.food_22,
     price: 11,
   description: "Soft veg roll filled with tasty vegetables and spices.",
       category: "Dosa",
@@ -458,7 +466,7 @@ description: "Fresh healthy salad prepared with seasonal vegetables.",
   {
     _id: 23,
     name: "Veg momos",
-    image: assests.food_23,
+    image: assets.food_23,
     price: 5,
   description: "Classic veg momos stuffed with fresh vegetables and herbs.",
       category: "Momos",
@@ -466,7 +474,7 @@ description: "Fresh healthy salad prepared with seasonal vegetables.",
   {
     _id: 24,
     name: "Fry Momos",
-    image: assests.food_24,
+    image: assets.food_24,
     price: 6,
  description: "Crispy fried momos served with spicy chutney.",
      category: "Momos",
@@ -475,7 +483,7 @@ description: "Fresh healthy salad prepared with seasonal vegetables.",
   {
     _id: 25,
     name: "Lamon Juice",
-    image: assests.food_25,
+    image: assets.food_25,
     price: 7,
   description: "Fresh lemon juice with a perfect balance of sweet and sour taste.",
       category: "Fresh Juice",
@@ -483,7 +491,7 @@ description: "Fresh healthy salad prepared with seasonal vegetables.",
   {
     _id: 26,
     name: "Chees pizza",
-    image: assests.food_26,
+    image: assets.food_26,
     price: 5,
   description: "Cheese pizza topped with melted cheese and soft crust.",
       category: "Pizza",
@@ -491,7 +499,7 @@ description: "Fresh healthy salad prepared with seasonal vegetables.",
   {
     _id: 27,
     name: "Onion Pizza",
-    image: assests.food_27,
+    image: assets.food_27,
     price: 6,
   description: "Onion pizza loaded with caramelized onions and cheese.",
       category: "Pizza",
@@ -499,7 +507,7 @@ description: "Fresh healthy salad prepared with seasonal vegetables.",
   {
     _id: 28,
     name: "Burger",
-    image: assests.food_28,
+    image: assets.food_28,
     price: 6,
 description: "Tasty burger filled with crispy patty and fresh veggies.",
     category: "Burger",
@@ -507,7 +515,7 @@ description: "Tasty burger filled with crispy patty and fresh veggies.",
   {
     _id: 29,
     name: "Sandwich",
-    image: assests.food_29,
+    image: assets.food_29,
     price: 5,
   description: "Fresh sandwich layered with vegetables and delicious sauces.",
       category: "Sandwich",

@@ -6,15 +6,24 @@
     scroll-behavior: smooth;
 }
 
-body{
+html, body{
     min-height: 90vh;
     font-family: Arial, sans-serif;
+    overflow-x: hidden;
 }
 
 .container{
   width: 90%;
   max-width: 1200px;
   margin: 40px auto;
+}
+
+@media (max-width: 750px) {
+  .container {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0;
+  }
 }
 
 a{

@@ -1,11 +1,13 @@
-import React, { useState } from 'react'
+import React, { useState, useContext } from 'react'
 import Header from "../../componenets/Header/Header"
 import "./Home.css"
 import ExploerMenu from '../../componenets/ExploerMenu/ExploerMenu'
 import FoodDisplay from '../../componenets/FoodDisplay/FoodDisplay'
 import AppDownload from '../../componenets/AppDownload/AppDownload'
+import { StoreContext } from '../../context/storeContext'
+
 const Home = () => {
-  const [category, setCategory] = useState("All")
+  const { category, setCategory } = useContext(StoreContext)
   return (
     <div>
     <Header/>
