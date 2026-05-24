@@ -1,6 +1,6 @@
 import React, { createContext, useContext, useEffect, useState } from "react";
 import axios from "axios";
-import { StoreContext } from "./storeContext";
+import { StoreContext } from "./StoreContext";
 import { toast } from "react-toastify";
 
 export const WishlistContext = createContext(null);
